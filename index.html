@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>ICT Seatwork 2</title>
+    <style>
+        body {
+            font-family: "Courier New", Courier, monospace;
+            background-color: #f4f4f4;
+            color: #222;
+            text-align: center;
+            padding: 40px;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            margin-top: 40px;
+        }
+
+        button {
+            font-family: inherit;
+            padding: 10px 20px;
+            margin: 10px;
+            border: 2px solid #222;
+            background-color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #222;
+            color: white;
+        }
+
+        input {
+            font-family: inherit;
+            padding: 8px;
+            margin: 5px;
+            border: 1px solid #aaa;
+            width: 200px;
+        }
+
+        #output {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            background-color: white;
+            display: inline-block;
+            text-align: left;
+            min-width: 300px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Classmate Introductions</h1>
+    <button py-click="show_classmates">Show Classmates</button>
+    <div id="output"></div>
+
+    <h2>Add New Classmate</h2>
+    <input type="text" id="name" placeholder="Name"><br>
+    <input type="text" id="section" placeholder="Section"><br>
+    <input type="text" id="subject" placeholder="Favorite Subject"><br>
+
+    <button py-click="add_classmate">Add Classmate</button>
+
+    <py-script src="main.py"></py-script>
+
+</body>
+</html>
